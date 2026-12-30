@@ -39,6 +39,9 @@ author_profile: true
         {% if paper.link != "" %}
           | <a href="{{ paper.link }}" target="_blank" style="text-decoration: none;">[Paper]</a>
         {% endif %}
+        {% if paper.code and paper.code != "" %}
+          | <a href="{{ paper.code }}" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">[Code]</a>
+        {% endif %}
       </li>
     {% endfor %}
   </ul>
