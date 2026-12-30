@@ -20,7 +20,7 @@ journals:
     date: "2022-06-01"
     if: "17.2"
     link: ""
-    code: https://github.com/yangyuwenyang/MIMO-Detector-Selection-With-Federated-Learning/tree/main
+    #code: https://github.com/yangyuwenyang/MIMO-Detector-Selection-With-Federated-Learning/tree/main
 
   - title: "Deep Unsupervised Learning for Joint Antenna Selection and Hybrid Beamforming"
     authors: "Z. Liu, <b>Y. Yang</b>, F. Gao, et al."
